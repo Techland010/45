@@ -1,0 +1,9 @@
+CACHE MANIFEST
+# Tech Land selector v1
+
+CACHE:
+./
+index.html
+
+NETWORK:
+*
